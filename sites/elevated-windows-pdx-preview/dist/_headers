@@ -1,0 +1,11 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-KKenv7/OtxdSwCcby4v9jQFz62+IA/i/PJGtTf+2cDQ=' 'sha256-XO+q1accA2Rw1q6PRpkwkknYUBDOrFouVNnt8L1qq7I=' 'sha256-dciN/6wIn1cPbhy78zGRW4UpHoW1AFdW8B3/EHWpLD4=' https://widget.gethearth.com https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://asset-tidycal.b-cdn.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://www.google.com; connect-src 'self' https://*.gethearth.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://www.google.com https://ad.doubleclick.net; frame-src https://*.gethearth.com https://elevated-windows-catalogs.qua-van-nguyen.workers.dev https://www.googletagmanager.com https://tidycal.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'
+https://elevated-windows-pdx-preview.qua-van-nguyen.workers.dev/*
+  X-Robots-Tag: noindex, follow
+https://:version.elevated-windows-pdx-preview.qua-van-nguyen.workers.dev/*
+  X-Robots-Tag: noindex, follow
+/assets/*
+  Cache-Control: public, max-age=604800

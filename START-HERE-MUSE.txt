@@ -1,0 +1,33 @@
+ELEVATED WINDOWS PDX - SOURCE PACKAGE FOR MUSE
+Packaged December 3, 2026.
+
+Start in: sites/elevated-windows-pdx-preview/
+Live website: https://www.elevatedwindowspdx.com/
+
+Extract the entire ZIP and preserve the folder structure. The build uses the
+included outputs/ inventory and the sibling catalog manifest and cover images.
+
+SETUP AND BUILD
+Use Node.js 20.18.1 or newer and pnpm.
+From sites/elevated-windows-pdx-preview/ run:
+  pnpm install --frozen-lockfile
+  node build-site.mjs
+
+For local preview, serve dist/ with a static HTTP server.
+
+KEY FILES
+build-site.mjs - main build script
+content/ - authored content, configuration, and source assets
+scripts/ - build helpers and verification tools
+privacy-policy-page.mjs - privacy policy page generator
+window-preview-page.mjs - window preview page generator
+dist/ - current website output, authored CSS/JS, and mirrored assets
+wrangler.jsonc - existing Cloudflare hosting configuration
+
+Keep dist/: it contains assets and authored code that the build does not recreate.
+The site links to existing hosted catalog PDFs. This ZIP includes the catalog
+manifest and covers needed to rebuild the website, not the separate PDF service.
+
+node_modules, .wrangler, and .git are omitted. Install dependencies as above.
+Original source files are included unchanged. README.txt and publication-state.json
+contain project history; this dated note describes the Muse handoff.

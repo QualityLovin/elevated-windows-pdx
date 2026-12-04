@@ -1,0 +1,3 @@
+/honeycomb -> /honeycomb-shades 301
+/zebra -> /zebra-shades 301
+/roman -> /roman-shades 301

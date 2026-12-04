@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "hillsboro-dual-ceiling-track-curtains",
+      "route": "/portfolio/dual-ceiling-track-curtains-hillsboro-or",
+      "title": "Dual Ceiling-Track Curtains in Hillsboro, OR",
+      "city": "Hillsboro, OR",
+      "description": "See customer-supplied white sheer curtains and taupe drapery installed on dual ceiling-mounted tracks in Hillsboro, OR, by Elevated Windows PDX.",
+      "paragraphs": [
+        "Customer-supplied curtains bring a soft, finished look to this Hillsboro home. Elevated Windows PDX installed the dual ceiling-mounted tracks and hung the white sheer curtains and taupe drapery, creating a coordinated look across the living area, bedroom, office and dining room.",
+        "The separate tracks let each curtain layer move independently, while the ceiling-height installation keeps the hardware discreet and emphasizes the height of the windows.",
+        "Curtain and dual ceiling-track installation by Elevated Windows PDX."
+      ],
+      "heroPhotoId": "living-area",
+      "provenance": "Owner-provided installation photographs; Hillsboro, Oregon location confirmed by owner. Customer supplied the curtains; Elevated Windows PDX performed the dual ceiling-track and curtain installation. No customer identity, street address, project price or installation date published.",
+      "photos": [
+        {
+          "id": "living-area",
+          "assetId": "ewp-5bf3112c70e7",
+          "sourceFile": "content/portfolio/hillsboro-dual-ceiling-track/living-area-5bf3112c70e7.webp",
+          "publicPath": "/assets/portfolio/hillsboro-dual-ceiling-track/living-area-5bf3112c70e7.webp",
+          "width": 1280,
+          "height": 960,
+          "alt": "Ceiling-mounted white sheer curtains and taupe drapery across the living area in Hillsboro, Oregon.",
+          "caption": "Layered curtains across the living area.",
+          "sha256": "f15fa75eed6dbcc9f486b2fafc4e39347884cf16517be5570d760f0d5cba7155"
+        },
+        {
+          "id": "bedroom",
+          "assetId": "ewp-f086c774146a",
+          "sourceFile": "content/portfolio/hillsboro-dual-ceiling-track/bedroom-f086c774146a.webp",
+          "publicPath": "/assets/portfolio/hillsboro-dual-ceiling-track/bedroom-f086c774146a.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": "White sheer curtains and taupe drapery on separate ceiling tracks in the bedroom.",
+          "caption": "Bedroom curtains with separate sheer and drapery layers.",
+          "sha256": "83966e083981fc8fb5787e37f138aa99ae0c6306339a492a197d753d6e9d763b"
+        },
+        {
+          "id": "office",
+          "assetId": "ewp-0cf606b99c4f",
+          "sourceFile": "content/portfolio/hillsboro-dual-ceiling-track/office-0cf606b99c4f.webp",
+          "publicPath": "/assets/portfolio/hillsboro-dual-ceiling-track/office-0cf606b99c4f.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": "White sheer curtains with taupe drapery pulled to each side of the office window.",
+          "caption": "Layered curtains in the office.",
+          "sha256": "20c328e488290f273a2f2fc0956df81dc2c59d190b1a7c6c48da7a1748c2fe7f"
+        },
+        {
+          "id": "dining",
+          "assetId": "ewp-f5951e6db546",
+          "sourceFile": "content/portfolio/hillsboro-dual-ceiling-track/dining-f5951e6db546.webp",
+          "publicPath": "/assets/portfolio/hillsboro-dual-ceiling-track/dining-f5951e6db546.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": "Ceiling-height white sheer curtains and taupe drapery behind the dining table.",
+          "caption": "Coordinated curtains in the dining room.",
+          "sha256": "a92904e88ad214992a1d23a8f79cb3b5d76153fe9337d2453efa701b3d933af6"
+        },
+        {
+          "id": "track-detail",
+          "assetId": "ewp-ba97ad5c045e",
+          "sourceFile": "content/portfolio/hillsboro-dual-ceiling-track/track-detail-ba97ad5c045e.webp",
+          "publicPath": "/assets/portfolio/hillsboro-dual-ceiling-track/track-detail-ba97ad5c045e.webp",
+          "width": 960,
+          "height": 1280,
+          "alt": "Two parallel curtain tracks mounted at the ceiling above a window, shown with an installation ladder.",
+          "caption": "Installation detail: two ceiling-mounted curtain tracks.",
+          "sha256": "55d8b9285c506806e567b3f44506c7dd09d4f1d4b85f8622356d27ad96f13183"
+        }
+      ],
+      "installationOnly": true,
+      "callToAction": {
+        "title": "Need curtain installation?",
+        "description": "Already have your curtains? Share your project details with Qua for a quote to install customer-supplied curtains and tracks.",
+        "label": "See installation services",
+        "href": "/services"
+      }
+    }
+  ]
+}

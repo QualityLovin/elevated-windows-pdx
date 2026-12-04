@@ -1,0 +1,23 @@
+{
+  "name": "elevated-windows-pdx-preview",
+  "account_id": "1fe6f9852d1dcd1c8c0dc106bf12b710",
+  "compatibility_date": "2026-05-22",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "drop-trailing-slash"
+  },
+  "routes": [
+    {
+      "pattern": "elevatedwindowspdx.com",
+      "custom_domain": true,
+      "zone_id": "232d5a4ec6e48b60f2552b4a5324a2ad"
+    },
+    {
+      "pattern": "www.elevatedwindowspdx.com",
+      "custom_domain": true,
+      "zone_id": "232d5a4ec6e48b60f2552b4a5324a2ad"
+    }
+  ]
+}

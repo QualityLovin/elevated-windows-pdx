@@ -1,0 +1,1312 @@
+{
+  "status": "live_verified",
+  "verified_at_utc": "2026-12-02T18:13:22.649376+00:00",
+  "worker_name": "elevated-windows-pdx-preview",
+  "version_id": "5f3b085a-263b-47f2-b8e6-fb8610e2bf16",
+  "preview_url": "https://elevated-windows-pdx-preview.qua-van-nguyen.workers.dev/",
+  "source_origin": "https://www.elevatedwindowspdx.com",
+  "hosting": "Cloudflare assets-only Worker",
+  "hosting_monthly_cost": 0,
+  "paid_services_added": false,
+  "pages": 67,
+  "service_area_pages": 20,
+  "portfolio_detail_pages": 13,
+  "blog_paths": 2,
+  "redirects": 6,
+  "preview_noindex": true,
+  "canonical_origin": "https://www.elevatedwindowspdx.com",
+  "production_domain_changed": true,
+  "dns_changed": true,
+  "subscriptions_cancelled": false,
+  "external_widget_dependencies_removed": [
+    "Elfsight",
+    "Squarespace runtime"
+  ],
+  "catalogs": 9,
+  "before_after_pairs": 5,
+  "review_excerpts": 6,
+  "review_refresh": "Manual selection with source links; no automatic Google feed",
+  "analytics": {
+    "ga4_id": "G-735LM7KV7L",
+    "production_loader_restored": true,
+    "loaded_in_live_browser": true,
+    "preview_tracking_disabled": true,
+    "backend_event_arrival_independently_checked": false,
+    "search_console_dns_verification_records_preserved": 2
+  },
+  "verification": {
+    "all_64_live_pages_http_200_and_body_hash_match": true,
+    "redirects_and_404_verified": true,
+    "static_blockers": 0,
+    "mobile_page_types_reviewed": 9,
+    "mobile_width": 390,
+    "live_desktop_home_and_catalog_reviewed": true,
+    "interactions_verified": [
+      "mobile menu",
+      "FAQ expansion",
+      "keyboard before-after slider",
+      "photo open/close",
+      "financing calculator render"
+    ],
+    "booking_or_customer_message_sent": false,
+    "production_indexability_verified": true,
+    "apex_www_http_https_redirects_verified_at_cloudflare_edge": true,
+    "https_certificate_validation_passed": true,
+    "mobile_menu_and_booking_verified_on_public_domain": true,
+    "nine_catalog_links_verified": true,
+    "actual_browser_catalog_download_hash_matched": true,
+    "email_search_dns_parity_passed": true,
+    "all_65_live_pages_http_200_and_body_hash_match": true,
+    "window_photo_preview_live_and_local_photo_test_passed": true,
+    "sitemap_canonical_urls": 65,
+    "all_66_live_pages_http_200_and_body_hash_match": true,
+    "hillsboro_curtain_portfolio_live_assets_hash_match": true,
+    "hillsboro_project_www_and_apex_verified": true
+  },
+  "evidence": {
+    "static": "outputs/pdx-cloudflare-build-2026-11-11/static-final-audit.json",
+    "live": "outputs/pdx-cloudflare-build-2026-11-11/live-verification.json",
+    "browser": "outputs/pdx-domain-cutover-2026-11-11/browser-verification.json",
+    "screenshot": "outputs/pdx-domain-cutover-2026-11-11/live-www-home-final.png",
+    "production_live": "outputs/pdx-cloudflare-cutover-2026-11-11/live-verification-www.json",
+    "domain_edge": "outputs/pdx-domain-cutover-2026-11-11/curl-forced-cloudflare-edge-verification.json",
+    "dns_parity": "outputs/pdx-domain-cutover-2026-11-11/final-email-dns-parity.json",
+    "cloudflare_active_screenshot": "outputs/pdx-domain-cutover-2026-11-11/cloudflare-active-domain.png",
+    "homepage_mobile_gap": "outputs/pdx-mobile-gap-2026-11-11",
+    "horizontal_rows": "outputs/pdx-horizontal-rows-2026-11-11",
+    "business_logo_update": "outputs/pdx-branding-update-2026-11-24",
+    "hillsboro_curtain_portfolio": "outputs/hillsboro-curtain-portfolio-2026-11-25",
+    "privacy_policy_2026_12_02": "C:\\Users\\quava\\OneDrive\\Documents\\ChatGPT\\Elevated WIndow website\\verification\\privacy-policy-2026-12-02"
+  },
+  "next_step": "Use https://www.elevatedwindowspdx.com/privacy-policy in the Privacy policy URL field of the Google Ads lead form.",
+  "history": [
+    {
+      "at_utc": "2026-11-12T00:28:50.794Z",
+      "previous": {
+        "status": "published_review_copy_verified",
+        "version_id": "a469e5dd-9a00-464c-a9e8-cbdd1208b813",
+        "preview_url": "https://elevated-windows-pdx-preview.qua-van-nguyen.workers.dev/"
+      },
+      "status": "live_on_custom_domain_verified",
+      "version_id": "de5497f8-2f7c-4cd7-8b45-ea46a9a1531a",
+      "evidence_directory": "outputs/pdx-domain-cutover-2026-11-11"
+    },
+    {
+      "at_utc": "2026-11-12T00:50:31.712Z",
+      "status": "homepage_mobile_gap_repaired_verified",
+      "previous_version_id": "de5497f8-2f7c-4cd7-8b45-ea46a9a1531a",
+      "version_id": "5e57a676-99c6-43a7-9afe-8a7612f551ed",
+      "evidence_directory": "outputs/pdx-mobile-gap-2026-11-11",
+      "pages_changed": [
+        "/",
+        "/home"
+      ],
+      "other_pages_unchanged": 62,
+      "zero_area_clip_references_normalized": 8,
+      "photo_panels_per_homepage": 2,
+      "mobile_photo_height_at_390": 312,
+      "desktop_first_photo_height_at_1000": 1000,
+      "both_photos_loaded_in_live_mobile_browser": true,
+      "all_64_live_pages_http_200_and_body_hash_match": true,
+      "overflow": false,
+      "console_errors_or_warnings": 0
+    },
+    {
+      "at_utc": "2026-11-12T01:05:24.887Z",
+      "local_date": "2026-11-11",
+      "status": "horizontal_portfolio_and_reviews_published_verified",
+      "previous_version_id": "5e57a676-99c6-43a7-9afe-8a7612f551ed",
+      "version_id": "9603231e-9e49-4330-9d98-6b4e1929654a",
+      "evidence_directory": "outputs/pdx-horizontal-rows-2026-11-11",
+      "changed_pages": 16,
+      "unchanged_pages": 48,
+      "all_64_live_pages_http_200_and_body_hash_match": true,
+      "live_assets": [
+        {
+          "name": "carousels.css",
+          "status": 200,
+          "sha256": "742574ce57459aee8a719fec4da2270836061c978d4176648f17e6ba39e49d88",
+          "matches_local": true
+        },
+        {
+          "name": "carousels.js",
+          "status": 200,
+          "sha256": "08df6401f5998b1148fa3ab3dc28385bd303cd35d8a87b3f6812110c4f6e2c10",
+          "matches_local": true
+        }
+      ],
+      "scope": [
+        "Homepage project photos and customer reviews",
+        "Portfolio index",
+        "Individual project photo galleries",
+        "Before and after comparison gallery"
+      ],
+      "homepage_project_photos": 14,
+      "homepage_review_excerpts": 6,
+      "portfolio_projects": 12,
+      "before_after_comparisons": 5,
+      "all_existing_content_images_links_preserved": true,
+      "mobile_width": 390,
+      "desktop_width": 1280,
+      "keyboard_arrow_home_end_verified": true,
+      "arrow_controls_verified": true,
+      "photo_lightbox_verified": true,
+      "comparison_slider_keyboard_verified": true,
+      "overflow": false,
+      "console_errors_or_warnings": 0,
+      "autoplay": false
+    },
+    {
+      "at_utc": "2026-11-12T19:15:37.511Z",
+      "local_date": "2026-11-12",
+      "status": "seo_audit_and_repairs_verified",
+      "evidence_directory": "outputs/seo-audit-2026-11-12",
+      "previous_version_id": "9603231e-9e49-4330-9d98-6b4e1929654a",
+      "metadata_version_id": "169b25dd-c57a-4717-9e6c-2fbc1222bf30",
+      "version_id": "48a5dc2d-0229-41ad-a330-b31ce56e6064",
+      "pages_verified": 64,
+      "metadata_pages_improved": 36,
+      "legacy_redirects_added": 3,
+      "body_changes": 0,
+      "canonical_changes": 0
+    },
+    {
+      "at_utc": "2026-11-12T22:18:43.746Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_published_verified",
+      "previous_version_id": "48a5dc2d-0229-41ad-a330-b31ce56e6064",
+      "version_id": "dc843b23-6662-4685-b99e-dc321c979539",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-2026-11-12",
+      "pages": 65,
+      "sitemap_canonical_urls": 64
+    },
+    {
+      "at_utc": "2026-11-12T22:36:55.350Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_motion_corrections_published_verified",
+      "previous_version_id": "dc843b23-6662-4685-b99e-dc321c979539",
+      "version_id": "69370e88-5536-4f7f-90cf-fc9f9cd7cd1a",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-corrections-2026-11-12",
+      "changes": [
+        "Fabric-covered valances on roller and zebra previews",
+        "Independent zebra raise/lower and two-layer band alignment",
+        "Zebra default fully lowered and closed; alignment cycles open, closed, open",
+        "Sheer travel lowers with closed vanes, opens only at the bottom, and closes before raising in reverse",
+        "Saved PNG includes selected movement/privacy state"
+      ],
+      "ui": {
+        "zebra_alignment_open_start": 0,
+        "zebra_alignment_closed": 50,
+        "zebra_alignment_open_end": 100,
+        "sheer_raised_closed": 0,
+        "sheer_lowered_closed": 80,
+        "sheer_lowered_open": 100
+      },
+      "verification": {
+        "all_65_live_html_hashes_match": true,
+        "changed_page_and_four_assets_hash_match": true,
+        "original_64_pages_unchanged": true,
+        "catalog_579_codes_plus_3_examples_unchanged": true,
+        "all_1164_swatch_files_unchanged": true,
+        "nine_original_pdfs_unchanged": true,
+        "default_zebra_closed_verified_in_live_ui": true,
+        "sheer_lowering_and_bottom_opening_verified_in_live_ui": true,
+        "reverse_sheer_motion_tested": true,
+        "per_window_motion_independence_verified": true,
+        "mobile_controls_no_overflow": true,
+        "saved_png_reviewed": true,
+        "browser_console_errors_or_warnings": 0
+      },
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true
+    },
+    {
+      "at_utc": "2026-11-13T02:08:51.174Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_wall_mounted_curtains_published_verified",
+      "previous_version_id": "69370e88-5536-4f7f-90cf-fc9f9cd7cd1a",
+      "version_id": "1b56b561-bd50-4a14-b199-7ec1cd10cbae",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-curtains-2026-11-12",
+      "changes": [
+        "Curtains extend onto wall above and beside original window opening, instead of being clipped to glass",
+        "Separate wall rod and track with independently chosen hardware finish",
+        "Catalog examples: ball-finial rod71066 in white/black/gold; rectangular track22069/22068 in white/silver-gray/black/gold",
+        "Adjustable side extension, hardware height and below-sill curtain drop",
+        "Each window keeps separate hardware, finish and mount settings; new windows copy choices without shared state",
+        "Saved PNG includes the selected hardware model and finish"
+      ],
+      "hardware_catalog_audit": "catalog-hardware-audit.json",
+      "verification": {
+        "all_65_live_html_hashes_match": true,
+        "five_changed_files_live_hash_match": true,
+        "all_six_redirects_verified": true,
+        "two_hardware_pdfs_live_hash_match": true,
+        "original_64_pages_and_seo_unchanged": true,
+        "all_582_fabric_choices_unchanged": true,
+        "all_1164_swatch_files_unchanged": true,
+        "nine_original_pdfs_unchanged": true,
+        "non_curtain_drawing_commands_unchanged": true,
+        "per_window_independence_and_copy_tested": true,
+        "hardware_finish_independent_from_fabric": true,
+        "wall_projection_and_perspective_tested": true,
+        "open_curtains_stack_outside_glass": true,
+        "desktop_browser_width": 1280,
+        "tablet_browser_width": 768,
+        "mobile_browser_width": 390,
+        "mobile_controls_no_overflow": true,
+        "live_rod_and_track_visually_verified": true,
+        "local_photo_selection_tested": true,
+        "png_download_tested_and_reviewed": true,
+        "browser_console_errors_or_warnings": 0
+      },
+      "screenshots": [
+        "browser/live-desktop.png",
+        "browser/live-track-closed.png",
+        "browser/live-mobile-controls.png",
+        "browser/live-mobile-preview.png"
+      ],
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true,
+      "limitations": [
+        "Illustrated preview and finish appearances are approximate; confirm physical samples, availability and compatibility before ordering.",
+        "Wall placement controls are visual proportions, not measuring tools.",
+        "Desktop mobile viewport was tested; physical Samsung hardware was not available."
+      ]
+    },
+    {
+      "at_utc": "2026-11-13T02:20:09.819Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_honeycomb_td_bu_published_verified",
+      "previous_version_id": "1b56b561-bd50-4a14-b199-7ec1cd10cbae",
+      "version_id": "207ec96d-c175-40c3-8a46-6833856c9aa1",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-honeycomb-2026-11-12",
+      "changes": [
+        "Honeycomb preview has a compact fixed valance/headrail matching catalog operating diagrams",
+        "Bottom-up mode and optional top-down / bottom-up mode with independent top and bottom controls",
+        "Movable rails surround the honeycomb fabric; four support cords cross the top gap",
+        "Rail crossing is prevented and a pleated stack remains when fully collapsed",
+        "Each window independently retains operation and movement settings; new windows copy safely",
+        "Downloaded PNG includes selected top-down and bottom-up percentages"
+      ],
+      "catalog_evidence": "catalog-operation-audit.json",
+      "verification": {
+        "all_65_live_html_hashes_match": true,
+        "five_changed_files_live_hash_match": true,
+        "curtains_module_unchanged_live": true,
+        "all_six_redirects_verified": true,
+        "main_catalog_live_served_hash_match": true,
+        "original_64_pages_and_seo_unchanged": true,
+        "all_582_fabric_choices_unchanged": true,
+        "all_1164_swatch_files_unchanged": true,
+        "nine_original_pdfs_unchanged": true,
+        "non_cellular_drawing_and_state_unchanged": true,
+        "non_cellular_motion_cases": 626,
+        "non_cellular_renderer_state_cases": 315,
+        "non_cellular_draw_command_cases": 48,
+        "cellular_normalized_layout_cases": 2205,
+        "actual_controller_handlers_tested": true,
+        "per_window_independence_and_copy_tested": true,
+        "top_only_and_both_gaps_visually_verified": true,
+        "full_top_and_bottom_travel_visually_verified": true,
+        "rail_crossing_prevented_in_both_directions": true,
+        "standard_mode_hides_top_gap": true,
+        "live_valance_and_dual_controls_visually_verified": true,
+        "desktop_browser_width": 1280,
+        "mobile_browser_width": 390,
+        "mobile_controls_no_overflow": true,
+        "png_download_tested_and_reviewed": true,
+        "browser_console_errors_or_warnings": 0
+      },
+      "screenshots": [
+        "browser/live-closed-valance.png",
+        "browser/live-desktop.png",
+        "browser/live-mobile-controls.png",
+        "browser/live-mobile-preview.png"
+      ],
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true,
+      "limitations": [
+        "Preview operation availability depends on fabric and size; final compatibility must be confirmed.",
+        "The rendering illustrates style and movement, not exact light transmission or measured fit.",
+        "Mobile viewport tested on desktop browser; physical Samsung hardware was not available."
+      ]
+    },
+    {
+      "at_utc": "2026-11-13T02:38:37.432Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_roman_folds_and_valance_finishes_published_verified",
+      "previous_version_id": "207ec96d-c175-40c3-8a46-6833856c9aa1",
+      "version_id": "d41fbc9b-a1f0-4d34-a6c5-c5301b74564b",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-roman-2026-11-12",
+      "changes": [
+        "Roman fabric gathers progressively into broad overlapping folds from the bottom",
+        "Raised Roman shades retain a visible layered fabric stack beneath the fixed top mount",
+        "Lowered flat sections and layered hems follow the dedicated Roman catalog room-photo references",
+        "Operation label, help and downloaded PNG explain the gathered folds and remaining raised stack",
+        "Roller and zebra valance finishes: black, white, gray or fabric wrapped to match the selected shade fabric",
+        "Honeycomb fixed and moving rail finishes: white, beige, black or gray, independent of fabric",
+        "Each window remembers separate per-family valance finishes; copied windows receive separate finish objects"
+      ],
+      "catalog_evidence": "catalog-operation-audit.json",
+      "verification": {
+        "all_65_live_html_hashes_match": true,
+        "changed_runtime_files_live_hash_match": true,
+        "all_six_redirects_verified": true,
+        "roman_catalog_live_served_hash_match": true,
+        "all_582_fabric_choices_unchanged": true,
+        "all_1164_swatch_files_unchanged": true,
+        "nine_original_pdfs_unchanged": true,
+        "seven_other_styles_preserved": true,
+        "latest_honeycomb_td_bu_preserved": true,
+        "latest_curtain_wall_mount_preserved": true,
+        "actual_controller_handlers_tested": true,
+        "per_window_positions_and_copy_tested": true,
+        "lowered_partial_and_full_raise_visually_verified": true,
+        "visible_full_raise_fabric_stack": true,
+        "desktop_browser_width": 1280,
+        "mobile_browser_width": 390,
+        "mobile_controls_no_overflow": true,
+        "png_download_tested_and_reviewed": true,
+        "browser_console_errors_or_warnings": 0,
+        "original_64_pages_and_seo_unchanged": true,
+        "preview_seo_header_footer_preserved": true,
+        "all_approved_valance_palettes_verified": true,
+        "fabric_wrapped_valance_follows_selected_swatch": true,
+        "solid_valance_color_independent_from_fabric": true,
+        "cellular_fixed_and_moving_rails_match_finish": true,
+        "per_family_and_per_window_finish_memory_verified": true,
+        "new_window_finish_objects_cloned": true,
+        "valance_included_in_png_summary": true,
+        "default_valance_draws_unchanged": true
+      },
+      "screenshots": [
+        "browser/live-lowered.png",
+        "browser/live-partial.png",
+        "browser/live-desktop.png",
+        "browser/live-mobile-controls.png",
+        "browser/live-mobile-preview.png",
+        "browser/live-roller-valance.png",
+        "browser/live-zebra-valance.png",
+        "browser/live-honeycomb-valance.png"
+      ],
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true,
+      "limitations": [
+        "Layering and retained stack size are illustrative, not manufacturer dimensions or an exact fold-count specification.",
+        "Preview color and fit remain approximate and require physical sample and measuring confirmation.",
+        "Mobile viewport was tested on desktop browser; physical Samsung hardware was not available."
+      ]
+    },
+    {
+      "at_utc": "2026-11-13T07:08:34.809Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_sheer_valance_finishes_published_verified",
+      "previous_version_id": "d41fbc9b-a1f0-4d34-a6c5-c5301b74564b",
+      "version_id": "6ec13a75-b11f-4aa2-824b-37236cf3efb0",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-sheer-valance-2026-11-12",
+      "changes": [
+        "Sheer / Shangri-La preview has a visible valance cassette with black, white, gray or matching fabric-wrap options",
+        "White is the default; solid finishes remain independent of shade fabric, while fabric wrap follows the selected swatch",
+        "Generic per-family/per-window memory, copying and PNG summaries now include sheer valance finishes"
+      ],
+      "catalog_evidence": "catalog-valance-audit.json",
+      "verification": {
+        "changed_js_files": 2,
+        "changed_js_live_hashes_match": true,
+        "preview_html_live_hash_unchanged": true,
+        "all_65_local_html_hashes_and_manifest_unchanged": true,
+        "motion_module_unchanged": true,
+        "seven_other_families_exact_draw_and_state_unchanged": true,
+        "sheer_finish_height_vane_cases": 36,
+        "other_family_exact_draw_cases": 42,
+        "actual_controller_handlers_tested": true,
+        "finish_choices_and_fabric_matching_verified": true,
+        "per_window_and_family_choices_preserved": true,
+        "finish_objects_copied_independently": true,
+        "png_summary_includes_sheer_valance": true,
+        "vanes_stay_closed_while_lowering": true,
+        "vanes_open_only_at_bottom": true,
+        "desktop_browser_width": 1280,
+        "mobile_browser_width": 390,
+        "mobile_no_overflow": true,
+        "png_download_visually_reviewed": true,
+        "browser_errors_or_warnings": 0
+      },
+      "screenshots": [
+        "browser/live-desktop.png",
+        "browser/live-mobile-controls.png"
+      ],
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true,
+      "limitations": [
+        "Cassette profile, operating system, fabric and size compatibility require final confirmation.",
+        "Screen colors and illustrated fit are approximate; physical samples and professional measurements remain necessary.",
+        "Mobile viewport tested in desktop browser; no physical Samsung hardware test."
+      ]
+    },
+    {
+      "at_utc": "2026-11-24T15:15:59.404Z",
+      "local_date": "2026-11-24",
+      "status": "website_contact_and_warranty_clarity_published_verified",
+      "previous_version_id": "6ec13a75-b11f-4aa2-824b-37236cf3efb0",
+      "version_id": "67975607-aa6a-4b42-b1c8-637cbde46d49",
+      "url": "https://www.elevatedwindowspdx.com/",
+      "evidence_directory": "outputs/pdx-website-clarity-fixes-2026-11-24",
+      "changes": [
+        "Added prominent Call, Text and Email actions with 503-998-4348 near the homepage consultation button and text preference explanation.",
+        "Qualified both homepage product-warranty badges for residential Oregon and Washington use, with 5-year motor and 1-year installation periods and direct warranty links.",
+        "Aligned About and FAQ warranty summaries with existing regional, original-owner/address, commercial/high-use and ancillary-charge qualifications; full Terms unchanged.",
+        "Aligned About reorder wording with the existing same-product-type condition; corrected Dominik name.",
+        "Synchronized FAQ structured data with visible updated answers."
+      ],
+      "verification": {
+        "static_pages": 65,
+        "static_resource_checks": 1072,
+        "static_issues": 0,
+        "www_live_pages_hash_match": 65,
+        "www_live_failures": 0,
+        "live_asset_checks_both_hosts": 37,
+        "live_asset_failures": 0,
+        "apex_edited_pages_hash_match": 4,
+        "protected_files_unchanged": 1528,
+        "swatches_unchanged": 1164,
+        "terms_html_unchanged": true,
+        "site_css_unchanged": true,
+        "faq_csp_jsonld_hash_verified": true,
+        "desktop_viewport": {
+          "width": 1280,
+          "height": 1000
+        },
+        "mobile_viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "mobile_no_horizontal_overflow": true,
+        "contact_action_height_px": 44,
+        "live_warranty_link_destination_verified": true,
+        "live_faq_accordion_verified": true,
+        "local_360px_layout_verified": true,
+        "booking_link_preserved": true,
+        "booking_not_submitted": true,
+        "dialer_and_mail_composer_not_opened": true,
+        "viewport_reset": true,
+        "temporary_browser_tab_closed": true
+      },
+      "screenshots": [
+        "live-desktop.jpg",
+        "live-mobile-contact.jpg",
+        "live-about-warranty.jpg",
+        "live-faq-warranty.jpg"
+      ],
+      "source_patch": {
+        "file": "source-update.zip",
+        "sha256": "7f52fc4e959b6757e61709d27098a3af4b5ea0d88a91990769b805400820c138"
+      },
+      "new_paid_services": false,
+      "pricing_changes": false,
+      "warranty_terms_changed": false,
+      "dns_or_mail_changes": false
+    },
+    {
+      "at_utc": "2026-11-24T16:59:09.281Z",
+      "local_date": "2026-11-24",
+      "status": "business_logo_update_published_verified",
+      "previous_version_id": "67975607-aa6a-4b42-b1c8-637cbde46d49",
+      "version_id": "af43c144-f367-4aa6-a8b3-34b132e5d97c",
+      "url": "https://www.elevatedwindowspdx.com/",
+      "evidence_directory": "outputs/pdx-branding-update-2026-11-24",
+      "changes": [
+        "Updated all 65 website headers to the approved Blinds, Shades & Curtains business logo, preserving the approved horizontal PNG bytes and cropping transparent padding only in the header display.",
+        "Updated 99 old logo social-image references and both Organization/publisher structured-data logo references to the new business assets.",
+        "Added curtains to the existing footer description on all 65 pages; project photographs and all other body content were preserved."
+      ],
+      "verification": {
+        "static_pages": 65,
+        "static_resource_checks": 1072,
+        "static_issues": 0,
+        "www_live_pages_hash_match": 65,
+        "www_live_failures": 0,
+        "apex_live_pages_hash_match": 65,
+        "live_checks_both_hosts": 73,
+        "live_failures": 0,
+        "new_logo_assets_verified_both_hosts": 2,
+        "updated_inline_schema_csp_hashes_verified": 2,
+        "non_hash_csp_unchanged": true,
+        "body_content_outside_header_footer_unchanged": true,
+        "footer_only_tagline_changed": true,
+        "project_photo_social_references_preserved": 30,
+        "swatches_unchanged": 1164,
+        "css_unchanged": true,
+        "text_free_favicon_preserved": true
+      },
+      "assets": [
+        {
+          "path": "/assets/brand/elevated-windows-horizontal.png",
+          "sha256": "f6c2df919314dd928d40ad3b1b9caecf5e5997a060800424c34c9e9afec144a7",
+          "bytes": 521109
+        },
+        {
+          "path": "/assets/brand/elevated-windows-social.png",
+          "sha256": "3b0d5bf79fd1532b4925c153ff01320dc796e48f9acff19da3bbf564fc3c7c2f",
+          "bytes": 1213452
+        }
+      ],
+      "new_paid_services": false,
+      "dns_or_mail_changes": false,
+      "historical_assets_rewritten": false
+    },
+    {
+      "at_utc": "2026-11-24T22:53:40Z",
+      "status": "published_and_verified_complete",
+      "version_id": "83cfda37-7f76-49f6-ac08-3c7641d3641f",
+      "change": "Updated two catalog card sizes/versioned links and corresponding photo-preview choices/page references",
+      "retired_zebra_choices_removed": 13,
+      "zebra_choices_remaining": 134,
+      "roller_choices_unchanged": 162,
+      "retained_zebra_page_links_corrected": 109,
+      "evidence": "outputs/catalog-refresh-2026-11-24/publication-verification.json"
+    },
+    {
+      "at_utc": "2026-11-24T23:34:54Z",
+      "status": "honeycomb_catalog_published_verified",
+      "previous_version_id": "83cfda37-7f76-49f6-ac08-3c7641d3641f",
+      "version_id": "a27f4cc6-b339-44dd-958e-531da2437e5a",
+      "evidence": "outputs/honeycomb-catalog-refresh-2026-11-24/publication-verification.json"
+    },
+    {
+      "at_utc": "2026-11-25T08:29:37.328Z",
+      "local_date": "2026-11-25",
+      "status": "live_verified",
+      "change": "hillsboro_customer_supplied_curtain_installation_portfolio",
+      "previous_version_id": "a27f4cc6-b339-44dd-958e-531da2437e5a",
+      "version_id": "b8f1fe90-750a-4830-81a4-f492fb33de94",
+      "url": "https://www.elevatedwindowspdx.com/portfolio/dual-ceiling-track-curtains-hillsboro-or",
+      "evidence": "outputs/hillsboro-curtain-portfolio-2026-11-25/website-live-verification.json",
+      "pages_verified": 66,
+      "portfolio_projects": 13,
+      "sitemap_canonical_urls": 65,
+      "photos": 5,
+      "customer_supplied_curtains": true,
+      "project_price_published": false,
+      "browser_verification_by_this_agent": false
+    },
+    {
+      "at": "2026-12-02T18:13:22.649376+00:00",
+      "status": "privacy_policy_published_verified",
+      "version_id": "5f3b085a-263b-47f2-b8e6-fb8610e2bf16",
+      "previous_version_id": "b8f1fe90-750a-4830-81a4-f492fb33de94",
+      "url": "https://www.elevatedwindowspdx.com/privacy-policy",
+      "source_files": [
+        "build-site.mjs",
+        "privacy-policy-page.mjs",
+        "content/privacy-policy.css"
+      ],
+      "changes": [
+        "Added privacy policy including Google Ads lead inquiries, analytics, third-party services, local photo preview, retention and contact choices.",
+        "Added Privacy Policy link to Customer Resources footer on all 67 pages.",
+        "Added canonical policy URL to sitemap."
+      ],
+      "verification": {
+        "live_www_pages_http_200_and_hash_match": 67,
+        "sitemap_canonical_urls": 66,
+        "local_resources_checked": 1098,
+        "policy_apex_and_www_http_200_and_hash_match": true,
+        "existing_main_content_unchanged": true,
+        "desktop_and_mobile_reviewed": true,
+        "privacy_body_text_px": 16,
+        "mobile_menu_and_section_links_checked": true
+      },
+      "evidence_directory": "C:\\Users\\quava\\OneDrive\\Documents\\ChatGPT\\Elevated WIndow website\\verification\\privacy-policy-2026-12-02",
+      "ad_campaign_changes": false,
+      "paid_services_added": false
+    }
+  ],
+  "production_url": "https://www.elevatedwindowspdx.com/",
+  "domain_connected": true,
+  "custom_domains": [
+    "elevatedwindowspdx.com",
+    "www.elevatedwindowspdx.com"
+  ],
+  "cloudflare_zone_id": "232d5a4ec6e48b60f2552b4a5324a2ad",
+  "cloudflare_zone_status": "active",
+  "nameservers": [
+    "milan.ns.cloudflare.com",
+    "novalee.ns.cloudflare.com"
+  ],
+  "registrar": "Namecheap",
+  "domain_registration_changed": false,
+  "production_indexable": true,
+  "sitemap_canonical_urls": 66,
+  "dns_cutover": {
+    "old_nameservers": [
+      "connect1.squarespacedns.com",
+      "connect2.squarespacedns.com"
+    ],
+    "new_nameservers": [
+      "milan.ns.cloudflare.com",
+      "novalee.ns.cloudflare.com"
+    ],
+    "zone_activated_at_utc": "2026-11-12T00:22:25.495480Z",
+    "old_website_records_replaced": 5,
+    "email_and_search_records_preserved": 10,
+    "authoritative_mail_parity_passed": true,
+    "old_dns_source_snapshot": "outputs/pdx-domain-cutover-2026-11-11/squarespace-authoritative-dns-before.txt",
+    "current_recursive_cache_note": "Some local/recursive apex queries still use cached Squarespace answers. Authoritative DNS, registry, Google resolver and forced-edge HTTPS confirm the new Cloudflare configuration.",
+    "canonical_redirect": {
+      "rule_id": "9d97cd0a03034107bbf3ae2b834f7f06",
+      "name": "PDX canonical HTTPS www",
+      "enabled": true,
+      "status": 301,
+      "filter": "(http.host eq \"elevatedwindowspdx.com\") or (http.host eq \"www.elevatedwindowspdx.com\" and not ssl)",
+      "target": "concat(\"https://www.elevatedwindowspdx.com\", http.request.uri.path)",
+      "preserve_query_string": true,
+      "edge_verified": true
+    }
+  },
+  "homepage_mobile_gap_repair": {
+    "at_utc": "2026-11-12T00:50:31.712Z",
+    "status": "homepage_mobile_gap_repaired_verified",
+    "previous_version_id": "de5497f8-2f7c-4cd7-8b45-ea46a9a1531a",
+    "version_id": "5e57a676-99c6-43a7-9afe-8a7612f551ed",
+    "evidence_directory": "outputs/pdx-mobile-gap-2026-11-11",
+    "pages_changed": [
+      "/",
+      "/home"
+    ],
+    "other_pages_unchanged": 62,
+    "zero_area_clip_references_normalized": 8,
+    "photo_panels_per_homepage": 2,
+    "mobile_photo_height_at_390": 312,
+    "desktop_first_photo_height_at_1000": 1000,
+    "both_photos_loaded_in_live_mobile_browser": true,
+    "all_64_live_pages_http_200_and_body_hash_match": true,
+    "overflow": false,
+    "console_errors_or_warnings": 0
+  },
+  "horizontal_portfolio_and_reviews": {
+    "at_utc": "2026-11-12T01:05:24.887Z",
+    "local_date": "2026-11-11",
+    "status": "horizontal_portfolio_and_reviews_published_verified",
+    "previous_version_id": "5e57a676-99c6-43a7-9afe-8a7612f551ed",
+    "version_id": "9603231e-9e49-4330-9d98-6b4e1929654a",
+    "evidence_directory": "outputs/pdx-horizontal-rows-2026-11-11",
+    "changed_pages": 16,
+    "unchanged_pages": 48,
+    "all_64_live_pages_http_200_and_body_hash_match": true,
+    "live_assets": [
+      {
+        "name": "carousels.css",
+        "status": 200,
+        "sha256": "742574ce57459aee8a719fec4da2270836061c978d4176648f17e6ba39e49d88",
+        "matches_local": true
+      },
+      {
+        "name": "carousels.js",
+        "status": 200,
+        "sha256": "08df6401f5998b1148fa3ab3dc28385bd303cd35d8a87b3f6812110c4f6e2c10",
+        "matches_local": true
+      }
+    ],
+    "scope": [
+      "Homepage project photos and customer reviews",
+      "Portfolio index",
+      "Individual project photo galleries",
+      "Before and after comparison gallery"
+    ],
+    "homepage_project_photos": 14,
+    "homepage_review_excerpts": 6,
+    "portfolio_projects": 12,
+    "before_after_comparisons": 5,
+    "all_existing_content_images_links_preserved": true,
+    "mobile_width": 390,
+    "desktop_width": 1280,
+    "keyboard_arrow_home_end_verified": true,
+    "arrow_controls_verified": true,
+    "photo_lightbox_verified": true,
+    "comparison_slider_keyboard_verified": true,
+    "overflow": false,
+    "console_errors_or_warnings": 0,
+    "autoplay": false
+  },
+  "seo_audit": {
+    "at_utc": "2026-11-12T19:15:37.511Z",
+    "local_date": "2026-11-12",
+    "status": "seo_audit_and_repairs_verified",
+    "evidence_directory": "outputs/seo-audit-2026-11-12",
+    "previous_version_id": "9603231e-9e49-4330-9d98-6b4e1929654a",
+    "metadata_version_id": "169b25dd-c57a-4717-9e6c-2fbc1222bf30",
+    "version_id": "48a5dc2d-0229-41ad-a330-b31ce56e6064",
+    "pages_verified": 64,
+    "metadata_pages_improved": 36,
+    "legacy_redirects_added": 3,
+    "body_changes": 0,
+    "canonical_changes": 0,
+    "all_unique_canonical_pages_have_unique_titles_and_descriptions": true,
+    "google": {
+      "account": "elevatedwindowspdx@gmail.com",
+      "verified_property": "sc-domain:elevatedwindowspdx.com",
+      "sitemap": "https://www.elevatedwindowspdx.com/sitemap.xml",
+      "sitemap_status": "Success",
+      "sitemap_last_read": "2026-11-10",
+      "discovered_urls": 63,
+      "indexing_report_updated": "2026-11-08",
+      "indexed_pages": 47,
+      "not_indexed_pages": 24,
+      "indexing_counts_pre_date_cloudflare_migration": true,
+      "legacy_404_repair_validation": {
+        "status": "started",
+        "started_local_date": "2026-11-12",
+        "affected_urls": 3,
+        "live_replacements_verified": true
+      },
+      "bay_area_property_visible_in_this_account": false,
+      "bay_area_index_status": "not_verified",
+      "bay_area_google_setup": "Not connected in the inspected account; property verification and sitemap submission remain."
+    }
+  },
+  "window_photo_preview": {
+    "at_utc": "2026-11-12T22:18:43.746Z",
+    "local_date": "2026-11-12",
+    "status": "window_photo_preview_published_verified",
+    "previous_version_id": "48a5dc2d-0229-41ad-a330-b31ce56e6064",
+    "version_id": "6ec13a75-b11f-4aa2-824b-37236cf3efb0",
+    "url": "https://www.elevatedwindowspdx.com/window-preview",
+    "evidence_directory": "outputs/window-photo-preview-2026-11-12",
+    "pages": 65,
+    "sitemap_canonical_urls": 64,
+    "style_families": 8,
+    "coded_catalog_colors": 579,
+    "curtain_catalog_color_examples": 3,
+    "curtain_examples_have_no_invented_codes": true,
+    "source_pdf_hashes_match_all_nine_originals": true,
+    "source_pdf_files_changed": false,
+    "reused_shadexs_pdf_swatches": true,
+    "reused_shadexs_commerce_or_prices": false,
+    "ai_room_photographs_used": false,
+    "artwork": "Authored Canvas treatment illustrations and SVG example room",
+    "excluded_codes": [
+      "83003K",
+      "82067D",
+      "82072E",
+      "83011G",
+      "83013C",
+      "83039B",
+      "93037J"
+    ],
+    "photo_upload_to_server": false,
+    "photos_sent_to_ai": false,
+    "persistent_photo_storage": false,
+    "photo_page_third_party_analytics": false,
+    "other_pages_ga4_preserved": true,
+    "paid_apis_or_plans_added": false,
+    "hosting_monthly_cost_added": 0,
+    "max_windows_per_photo": 6,
+    "photo_size_limit_bytes": 20971520,
+    "photo_render_long_edge_max_pixels": 1600,
+    "download": "Local PNG containing preview, style and catalog references",
+    "cta_locations": [
+      "/",
+      "/home",
+      "/products",
+      "/product-catalogs",
+      "all-page Customer Resources footer"
+    ],
+    "desktop_layout_width": 1280,
+    "mobile_layout_width": 390,
+    "live_user_photo_load_passed": true,
+    "live_browser_console_errors_or_warnings": 0,
+    "all_65_live_html_hashes_match": true,
+    "new_page_and_representative_asset_hash_checks": 24,
+    "local_asset_references_checked": 1165,
+    "limitations": [
+      "Illustrated colors, fabric texture, transparency and fit are approximate.",
+      "The curtain catalog supplies example colors, not individual fabric codes.",
+      "Current availability, compatibility and physical samples must be confirmed before an order.",
+      "Real Samsung hardware was not tested; desktop browser mobile viewport was tested."
+    ],
+    "screenshots": [
+      "browser/live-desktop.png",
+      "browser/live-mobile.png"
+    ],
+    "publisher": {
+      "version": "4.161.0",
+      "isolated_tool_path": "outputs/window-photo-preview-2026-11-12/publisher/node_modules/wrangler/bin/wrangler.js",
+      "existing_app_dependencies_changed": false,
+      "first_attempt": "4.92 asset-session HTTP500/10013; no version deployed",
+      "second_attempt": "4.92 file-upload HTTP500/401; no version deployed",
+      "successful_attempt": "4.161 uploaded remaining889files and deployed; exact priorJWTclaim not inspected"
+    },
+    "initial_release_version_id": "dc843b23-6662-4685-b99e-dc321c979539",
+    "verified_at_utc": "2026-11-13T07:08:34.809Z",
+    "motion_correction": {
+      "at_utc": "2026-11-12T22:36:55.350Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_motion_corrections_published_verified",
+      "previous_version_id": "dc843b23-6662-4685-b99e-dc321c979539",
+      "version_id": "69370e88-5536-4f7f-90cf-fc9f9cd7cd1a",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-corrections-2026-11-12",
+      "changes": [
+        "Fabric-covered valances on roller and zebra previews",
+        "Independent zebra raise/lower and two-layer band alignment",
+        "Zebra default fully lowered and closed; alignment cycles open, closed, open",
+        "Sheer travel lowers with closed vanes, opens only at the bottom, and closes before raising in reverse",
+        "Saved PNG includes selected movement/privacy state"
+      ],
+      "ui": {
+        "zebra_alignment_open_start": 0,
+        "zebra_alignment_closed": 50,
+        "zebra_alignment_open_end": 100,
+        "sheer_raised_closed": 0,
+        "sheer_lowered_closed": 80,
+        "sheer_lowered_open": 100
+      },
+      "verification": {
+        "all_65_live_html_hashes_match": true,
+        "changed_page_and_four_assets_hash_match": true,
+        "original_64_pages_unchanged": true,
+        "catalog_579_codes_plus_3_examples_unchanged": true,
+        "all_1164_swatch_files_unchanged": true,
+        "nine_original_pdfs_unchanged": true,
+        "default_zebra_closed_verified_in_live_ui": true,
+        "sheer_lowering_and_bottom_opening_verified_in_live_ui": true,
+        "reverse_sheer_motion_tested": true,
+        "per_window_motion_independence_verified": true,
+        "mobile_controls_no_overflow": true,
+        "saved_png_reviewed": true,
+        "browser_console_errors_or_warnings": 0
+      },
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true
+    },
+    "curtain_wall_mount_correction": {
+      "at_utc": "2026-11-13T02:08:51.174Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_wall_mounted_curtains_published_verified",
+      "previous_version_id": "69370e88-5536-4f7f-90cf-fc9f9cd7cd1a",
+      "version_id": "1b56b561-bd50-4a14-b199-7ec1cd10cbae",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-curtains-2026-11-12",
+      "changes": [
+        "Curtains extend onto wall above and beside original window opening, instead of being clipped to glass",
+        "Separate wall rod and track with independently chosen hardware finish",
+        "Catalog examples: ball-finial rod71066 in white/black/gold; rectangular track22069/22068 in white/silver-gray/black/gold",
+        "Adjustable side extension, hardware height and below-sill curtain drop",
+        "Each window keeps separate hardware, finish and mount settings; new windows copy choices without shared state",
+        "Saved PNG includes the selected hardware model and finish"
+      ],
+      "hardware_catalog_audit": "catalog-hardware-audit.json",
+      "verification": {
+        "all_65_live_html_hashes_match": true,
+        "five_changed_files_live_hash_match": true,
+        "all_six_redirects_verified": true,
+        "two_hardware_pdfs_live_hash_match": true,
+        "original_64_pages_and_seo_unchanged": true,
+        "all_582_fabric_choices_unchanged": true,
+        "all_1164_swatch_files_unchanged": true,
+        "nine_original_pdfs_unchanged": true,
+        "non_curtain_drawing_commands_unchanged": true,
+        "per_window_independence_and_copy_tested": true,
+        "hardware_finish_independent_from_fabric": true,
+        "wall_projection_and_perspective_tested": true,
+        "open_curtains_stack_outside_glass": true,
+        "desktop_browser_width": 1280,
+        "tablet_browser_width": 768,
+        "mobile_browser_width": 390,
+        "mobile_controls_no_overflow": true,
+        "live_rod_and_track_visually_verified": true,
+        "local_photo_selection_tested": true,
+        "png_download_tested_and_reviewed": true,
+        "browser_console_errors_or_warnings": 0
+      },
+      "screenshots": [
+        "browser/live-desktop.png",
+        "browser/live-track-closed.png",
+        "browser/live-mobile-controls.png",
+        "browser/live-mobile-preview.png"
+      ],
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true,
+      "limitations": [
+        "Illustrated preview and finish appearances are approximate; confirm physical samples, availability and compatibility before ordering.",
+        "Wall placement controls are visual proportions, not measuring tools.",
+        "Desktop mobile viewport was tested; physical Samsung hardware was not available."
+      ]
+    },
+    "honeycomb_correction": {
+      "at_utc": "2026-11-13T02:20:09.819Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_honeycomb_td_bu_published_verified",
+      "previous_version_id": "1b56b561-bd50-4a14-b199-7ec1cd10cbae",
+      "version_id": "207ec96d-c175-40c3-8a46-6833856c9aa1",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-honeycomb-2026-11-12",
+      "changes": [
+        "Honeycomb preview has a compact fixed valance/headrail matching catalog operating diagrams",
+        "Bottom-up mode and optional top-down / bottom-up mode with independent top and bottom controls",
+        "Movable rails surround the honeycomb fabric; four support cords cross the top gap",
+        "Rail crossing is prevented and a pleated stack remains when fully collapsed",
+        "Each window independently retains operation and movement settings; new windows copy safely",
+        "Downloaded PNG includes selected top-down and bottom-up percentages"
+      ],
+      "catalog_evidence": "catalog-operation-audit.json",
+      "verification": {
+        "all_65_live_html_hashes_match": true,
+        "five_changed_files_live_hash_match": true,
+        "curtains_module_unchanged_live": true,
+        "all_six_redirects_verified": true,
+        "main_catalog_live_served_hash_match": true,
+        "original_64_pages_and_seo_unchanged": true,
+        "all_582_fabric_choices_unchanged": true,
+        "all_1164_swatch_files_unchanged": true,
+        "nine_original_pdfs_unchanged": true,
+        "non_cellular_drawing_and_state_unchanged": true,
+        "non_cellular_motion_cases": 626,
+        "non_cellular_renderer_state_cases": 315,
+        "non_cellular_draw_command_cases": 48,
+        "cellular_normalized_layout_cases": 2205,
+        "actual_controller_handlers_tested": true,
+        "per_window_independence_and_copy_tested": true,
+        "top_only_and_both_gaps_visually_verified": true,
+        "full_top_and_bottom_travel_visually_verified": true,
+        "rail_crossing_prevented_in_both_directions": true,
+        "standard_mode_hides_top_gap": true,
+        "live_valance_and_dual_controls_visually_verified": true,
+        "desktop_browser_width": 1280,
+        "mobile_browser_width": 390,
+        "mobile_controls_no_overflow": true,
+        "png_download_tested_and_reviewed": true,
+        "browser_console_errors_or_warnings": 0
+      },
+      "screenshots": [
+        "browser/live-closed-valance.png",
+        "browser/live-desktop.png",
+        "browser/live-mobile-controls.png",
+        "browser/live-mobile-preview.png"
+      ],
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true,
+      "limitations": [
+        "Preview operation availability depends on fabric and size; final compatibility must be confirmed.",
+        "The rendering illustrates style and movement, not exact light transmission or measured fit.",
+        "Mobile viewport tested on desktop browser; physical Samsung hardware was not available."
+      ]
+    },
+    "roman_and_valance_correction": {
+      "at_utc": "2026-11-13T02:38:37.432Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_roman_folds_and_valance_finishes_published_verified",
+      "previous_version_id": "207ec96d-c175-40c3-8a46-6833856c9aa1",
+      "version_id": "d41fbc9b-a1f0-4d34-a6c5-c5301b74564b",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-roman-2026-11-12",
+      "changes": [
+        "Roman fabric gathers progressively into broad overlapping folds from the bottom",
+        "Raised Roman shades retain a visible layered fabric stack beneath the fixed top mount",
+        "Lowered flat sections and layered hems follow the dedicated Roman catalog room-photo references",
+        "Operation label, help and downloaded PNG explain the gathered folds and remaining raised stack",
+        "Roller and zebra valance finishes: black, white, gray or fabric wrapped to match the selected shade fabric",
+        "Honeycomb fixed and moving rail finishes: white, beige, black or gray, independent of fabric",
+        "Each window remembers separate per-family valance finishes; copied windows receive separate finish objects"
+      ],
+      "catalog_evidence": "catalog-operation-audit.json",
+      "verification": {
+        "all_65_live_html_hashes_match": true,
+        "changed_runtime_files_live_hash_match": true,
+        "all_six_redirects_verified": true,
+        "roman_catalog_live_served_hash_match": true,
+        "all_582_fabric_choices_unchanged": true,
+        "all_1164_swatch_files_unchanged": true,
+        "nine_original_pdfs_unchanged": true,
+        "seven_other_styles_preserved": true,
+        "latest_honeycomb_td_bu_preserved": true,
+        "latest_curtain_wall_mount_preserved": true,
+        "actual_controller_handlers_tested": true,
+        "per_window_positions_and_copy_tested": true,
+        "lowered_partial_and_full_raise_visually_verified": true,
+        "visible_full_raise_fabric_stack": true,
+        "desktop_browser_width": 1280,
+        "mobile_browser_width": 390,
+        "mobile_controls_no_overflow": true,
+        "png_download_tested_and_reviewed": true,
+        "browser_console_errors_or_warnings": 0,
+        "original_64_pages_and_seo_unchanged": true,
+        "preview_seo_header_footer_preserved": true,
+        "all_approved_valance_palettes_verified": true,
+        "fabric_wrapped_valance_follows_selected_swatch": true,
+        "solid_valance_color_independent_from_fabric": true,
+        "cellular_fixed_and_moving_rails_match_finish": true,
+        "per_family_and_per_window_finish_memory_verified": true,
+        "new_window_finish_objects_cloned": true,
+        "valance_included_in_png_summary": true,
+        "default_valance_draws_unchanged": true
+      },
+      "screenshots": [
+        "browser/live-lowered.png",
+        "browser/live-partial.png",
+        "browser/live-desktop.png",
+        "browser/live-mobile-controls.png",
+        "browser/live-mobile-preview.png",
+        "browser/live-roller-valance.png",
+        "browser/live-zebra-valance.png",
+        "browser/live-honeycomb-valance.png"
+      ],
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true,
+      "limitations": [
+        "Layering and retained stack size are illustrative, not manufacturer dimensions or an exact fold-count specification.",
+        "Preview color and fit remain approximate and require physical sample and measuring confirmation.",
+        "Mobile viewport was tested on desktop browser; physical Samsung hardware was not available."
+      ]
+    },
+    "sheer_valance_correction": {
+      "at_utc": "2026-11-13T07:08:34.809Z",
+      "local_date": "2026-11-12",
+      "status": "window_photo_preview_sheer_valance_finishes_published_verified",
+      "previous_version_id": "d41fbc9b-a1f0-4d34-a6c5-c5301b74564b",
+      "version_id": "6ec13a75-b11f-4aa2-824b-37236cf3efb0",
+      "url": "https://www.elevatedwindowspdx.com/window-preview",
+      "evidence_directory": "outputs/window-photo-preview-sheer-valance-2026-11-12",
+      "changes": [
+        "Sheer / Shangri-La preview has a visible valance cassette with black, white, gray or matching fabric-wrap options",
+        "White is the default; solid finishes remain independent of shade fabric, while fabric wrap follows the selected swatch",
+        "Generic per-family/per-window memory, copying and PNG summaries now include sheer valance finishes"
+      ],
+      "catalog_evidence": "catalog-valance-audit.json",
+      "verification": {
+        "changed_js_files": 2,
+        "changed_js_live_hashes_match": true,
+        "preview_html_live_hash_unchanged": true,
+        "all_65_local_html_hashes_and_manifest_unchanged": true,
+        "motion_module_unchanged": true,
+        "seven_other_families_exact_draw_and_state_unchanged": true,
+        "sheer_finish_height_vane_cases": 36,
+        "other_family_exact_draw_cases": 42,
+        "actual_controller_handlers_tested": true,
+        "finish_choices_and_fabric_matching_verified": true,
+        "per_window_and_family_choices_preserved": true,
+        "finish_objects_copied_independently": true,
+        "png_summary_includes_sheer_valance": true,
+        "vanes_stay_closed_while_lowering": true,
+        "vanes_open_only_at_bottom": true,
+        "desktop_browser_width": 1280,
+        "mobile_browser_width": 390,
+        "mobile_no_overflow": true,
+        "png_download_visually_reviewed": true,
+        "browser_errors_or_warnings": 0
+      },
+      "screenshots": [
+        "browser/live-desktop.png",
+        "browser/live-mobile-controls.png"
+      ],
+      "paid_services_added": false,
+      "hosting_monthly_cost_added": 0,
+      "photo_privacy_unchanged": true,
+      "limitations": [
+        "Cassette profile, operating system, fabric and size compatibility require final confirmation.",
+        "Screen colors and illustrated fit are approximate; physical samples and professional measurements remain necessary.",
+        "Mobile viewport tested in desktop browser; no physical Samsung hardware test."
+      ]
+    }
+  },
+  "website_clarity_update": {
+    "at_utc": "2026-11-24T15:15:59.404Z",
+    "local_date": "2026-11-24",
+    "status": "website_contact_and_warranty_clarity_published_verified",
+    "previous_version_id": "6ec13a75-b11f-4aa2-824b-37236cf3efb0",
+    "version_id": "67975607-aa6a-4b42-b1c8-637cbde46d49",
+    "url": "https://www.elevatedwindowspdx.com/",
+    "evidence_directory": "outputs/pdx-website-clarity-fixes-2026-11-24",
+    "changes": [
+      "Added prominent Call, Text and Email actions with 503-998-4348 near the homepage consultation button and text preference explanation.",
+      "Qualified both homepage product-warranty badges for residential Oregon and Washington use, with 5-year motor and 1-year installation periods and direct warranty links.",
+      "Aligned About and FAQ warranty summaries with existing regional, original-owner/address, commercial/high-use and ancillary-charge qualifications; full Terms unchanged.",
+      "Aligned About reorder wording with the existing same-product-type condition; corrected Dominik name.",
+      "Synchronized FAQ structured data with visible updated answers."
+    ],
+    "verification": {
+      "static_pages": 65,
+      "static_resource_checks": 1072,
+      "static_issues": 0,
+      "www_live_pages_hash_match": 65,
+      "www_live_failures": 0,
+      "live_asset_checks_both_hosts": 37,
+      "live_asset_failures": 0,
+      "apex_edited_pages_hash_match": 4,
+      "protected_files_unchanged": 1528,
+      "swatches_unchanged": 1164,
+      "terms_html_unchanged": true,
+      "site_css_unchanged": true,
+      "faq_csp_jsonld_hash_verified": true,
+      "desktop_viewport": {
+        "width": 1280,
+        "height": 1000
+      },
+      "mobile_viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "mobile_no_horizontal_overflow": true,
+      "contact_action_height_px": 44,
+      "live_warranty_link_destination_verified": true,
+      "live_faq_accordion_verified": true,
+      "local_360px_layout_verified": true,
+      "booking_link_preserved": true,
+      "booking_not_submitted": true,
+      "dialer_and_mail_composer_not_opened": true,
+      "viewport_reset": true,
+      "temporary_browser_tab_closed": true
+    },
+    "screenshots": [
+      "live-desktop.jpg",
+      "live-mobile-contact.jpg",
+      "live-about-warranty.jpg",
+      "live-faq-warranty.jpg"
+    ],
+    "source_patch": {
+      "file": "source-update.zip",
+      "sha256": "7f52fc4e959b6757e61709d27098a3af4b5ea0d88a91990769b805400820c138"
+    },
+    "new_paid_services": false,
+    "pricing_changes": false,
+    "warranty_terms_changed": false,
+    "dns_or_mail_changes": false
+  },
+  "business_logo_update": {
+    "at_utc": "2026-11-24T16:59:09.281Z",
+    "local_date": "2026-11-24",
+    "status": "business_logo_update_published_verified",
+    "previous_version_id": "67975607-aa6a-4b42-b1c8-637cbde46d49",
+    "version_id": "af43c144-f367-4aa6-a8b3-34b132e5d97c",
+    "url": "https://www.elevatedwindowspdx.com/",
+    "evidence_directory": "outputs/pdx-branding-update-2026-11-24",
+    "changes": [
+      "Updated all 65 website headers to the approved Blinds, Shades & Curtains business logo, preserving the approved horizontal PNG bytes and cropping transparent padding only in the header display.",
+      "Updated 99 old logo social-image references and both Organization/publisher structured-data logo references to the new business assets.",
+      "Added curtains to the existing footer description on all 65 pages; project photographs and all other body content were preserved."
+    ],
+    "verification": {
+      "static_pages": 65,
+      "static_resource_checks": 1072,
+      "static_issues": 0,
+      "www_live_pages_hash_match": 65,
+      "www_live_failures": 0,
+      "apex_live_pages_hash_match": 65,
+      "live_checks_both_hosts": 73,
+      "live_failures": 0,
+      "new_logo_assets_verified_both_hosts": 2,
+      "updated_inline_schema_csp_hashes_verified": 2,
+      "non_hash_csp_unchanged": true,
+      "body_content_outside_header_footer_unchanged": true,
+      "footer_only_tagline_changed": true,
+      "project_photo_social_references_preserved": 30,
+      "swatches_unchanged": 1164,
+      "css_unchanged": true,
+      "text_free_favicon_preserved": true
+    },
+    "assets": [
+      {
+        "path": "/assets/brand/elevated-windows-horizontal.png",
+        "sha256": "f6c2df919314dd928d40ad3b1b9caecf5e5997a060800424c34c9e9afec144a7",
+        "bytes": 521109
+      },
+      {
+        "path": "/assets/brand/elevated-windows-social.png",
+        "sha256": "3b0d5bf79fd1532b4925c153ff01320dc796e48f9acff19da3bbf564fc3c7c2f",
+        "bytes": 1213452
+      }
+    ],
+    "new_paid_services": false,
+    "dns_or_mail_changes": false,
+    "historical_assets_rewritten": false
+  },
+  "fabric_catalog_refresh_2026_11_24": {
+    "at_utc": "2026-11-24T22:53:40Z",
+    "status": "published_and_verified_complete",
+    "version_id": "83cfda37-7f76-49f6-ac08-3c7641d3641f",
+    "change": "Updated two catalog card sizes/versioned links and corresponding photo-preview choices/page references",
+    "retired_zebra_choices_removed": 13,
+    "zebra_choices_remaining": 134,
+    "roller_choices_unchanged": 162,
+    "retained_zebra_page_links_corrected": 109,
+    "evidence": "outputs/catalog-refresh-2026-11-24/publication-verification.json"
+  },
+  "honeycomb_catalog_refresh_2026_11_24": {
+    "at_utc": "2026-11-24T23:34:54Z",
+    "status": "published_and_verified_complete",
+    "version_id": "a27f4cc6-b339-44dd-958e-531da2437e5a",
+    "removed_codes": [
+      "93040A",
+      "93040B",
+      "93040C"
+    ],
+    "returned_colors_preserved": [
+      "93045B",
+      "93045D"
+    ],
+    "evidence": "outputs/honeycomb-catalog-refresh-2026-11-24/publication-verification.json"
+  },
+  "previous_version_id": "b8f1fe90-750a-4830-81a4-f492fb33de94",
+  "hillsboro_curtain_portfolio_2026_11_25": {
+    "at_utc": "2026-11-25T08:29:37.328Z",
+    "local_date": "2026-11-25",
+    "status": "live_verified",
+    "change": "hillsboro_customer_supplied_curtain_installation_portfolio",
+    "previous_version_id": "a27f4cc6-b339-44dd-958e-531da2437e5a",
+    "version_id": "b8f1fe90-750a-4830-81a4-f492fb33de94",
+    "url": "https://www.elevatedwindowspdx.com/portfolio/dual-ceiling-track-curtains-hillsboro-or",
+    "evidence": "outputs/hillsboro-curtain-portfolio-2026-11-25/website-live-verification.json",
+    "pages_verified": 66,
+    "portfolio_projects": 13,
+    "sitemap_canonical_urls": 65,
+    "photos": 5,
+    "customer_supplied_curtains": true,
+    "project_price_published": false,
+    "browser_verification_by_this_agent": false
+  },
+  "privacy_policy_2026_12_02": {
+    "at": "2026-12-02T18:13:22.649376+00:00",
+    "status": "privacy_policy_published_verified",
+    "version_id": "5f3b085a-263b-47f2-b8e6-fb8610e2bf16",
+    "previous_version_id": "b8f1fe90-750a-4830-81a4-f492fb33de94",
+    "url": "https://www.elevatedwindowspdx.com/privacy-policy",
+    "source_files": [
+      "build-site.mjs",
+      "privacy-policy-page.mjs",
+      "content/privacy-policy.css"
+    ],
+    "changes": [
+      "Added privacy policy including Google Ads lead inquiries, analytics, third-party services, local photo preview, retention and contact choices.",
+      "Added Privacy Policy link to Customer Resources footer on all 67 pages.",
+      "Added canonical policy URL to sitemap."
+    ],
+    "verification": {
+      "live_www_pages_http_200_and_hash_match": 67,
+      "sitemap_canonical_urls": 66,
+      "local_resources_checked": 1098,
+      "policy_apex_and_www_http_200_and_hash_match": true,
+      "existing_main_content_unchanged": true,
+      "desktop_and_mobile_reviewed": true,
+      "privacy_body_text_px": 16,
+      "mobile_menu_and_section_links_checked": true
+    },
+    "evidence_directory": "C:\\Users\\quava\\OneDrive\\Documents\\ChatGPT\\Elevated WIndow website\\verification\\privacy-policy-2026-12-02",
+    "ad_campaign_changes": false,
+    "paid_services_added": false
+  }
+}
